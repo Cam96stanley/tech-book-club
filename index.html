@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./reset.css" />
+
+    <link rel="stylesheet" href="./styles.css" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Tech book club</title>
+  </head>
+  <body>
+    <div class="site-top-background">
+      <header class="header">
+        <img src="./assets/images/logo.svg" alt="Tech book club logo" />
+      </header>
+      <main class="hero">
+        <div class="hero__cta-container">
+          <h1 class="text-preset-1-mobile hero__title">
+            Join the<br />
+            ultimate tech<br />
+            book club
+          </h1>
+          <p class="text-preset-5 hero__description">
+            Turn your reading time into learning time with fellow tech
+            enthusiasts. Get curated recommendations, join vibrant discussions,
+            and level up your skills one chapter at a time.
+          </p>
+          <button class="primary-button hero__button">
+            Review membership options
+            <img src="./assets/images/icon-arrow-down.svg" alt="down arrow" />
+          </button>
+          <div class="review__summary-container">
+            <img
+              class="review-avatars"
+              src="./assets/images/image-avatars.webp"
+              alt="Three small images of faces"
+            />
+            <div class="star__container">
+              <div class="stars">
+                <img src="./assets/images/icon-star.svg" alt="star icon" />
+                <img src="./assets/images/icon-star.svg" alt="star icon" />
+                <img src="./assets/images/icon-star.svg" alt="star icon" />
+                <img src="./assets/images/icon-star.svg" alt="star icon" />
+                <img src="./assets/images/icon-star.svg" alt="star icon" />
+              </div>
+              <p class="text-preset-7">200+ developers joined already</p>
+            </div>
+          </div>
+        </div>
+        <picture class="hero__image-container">
+          <source
+            media="(min-width: 1440px)"
+            srcset="./assets/images/image-hero-desktop.webp"
+          />
+
+          <source
+            media="(min-width: 768px)"
+            srcset="./assets/images/image-hero-tablet.webp"
+          />
+
+          <img
+            class="hero__image"
+            src="./assets/images/image-hero-mobile.webp"
+            alt="A group of people looking at a book"
+          />
+        </picture>
+      </main>
+    </div>
+    <div class="padding">
+      <section class="faq">
+        <div class="faq__text-container">
+          <h2 class="faq__title text-preset-2-mobile">
+            Read together,<br />
+            grow together
+          </h2>
+          <div class="faq__items-container">
+            <div class="faq__item">
+              <img
+                class="check-icon"
+                src="./assets/images/icon-check.svg"
+                alt="check mark icon"
+              />
+              <p class="text-preset-5">
+                Monthly curated tech reads selected by industry experts
+              </p>
+            </div>
+            <div class="faq__item">
+              <img
+                class="check-icon"
+                src="./assets/images/icon-check.svg"
+                alt="check mark icon"
+              />
+              <p class="text-preset-5">
+                Virtual and in-person meetups for deep-dive discussions
+              </p>
+            </div>
+            <div class="faq__item">
+              <img
+                class="check-icon"
+                src="./assets/images/icon-check.svg"
+                alt="check mark icon"
+              />
+              <p class="text-preset-5">
+                Early access to new tech book releases
+              </p>
+            </div>
+            <div class="faq__item">
+              <img
+                class="check-icon"
+                src="./assets/images/icon-check.svg"
+                alt="check mark icon"
+              />
+              <p class="text-preset-5">
+                Author Q&A sessions with tech thought leaders
+              </p>
+            </div>
+          </div>
+        </div>
+        <picture class="faq__image-container">
+          <source
+            media="(min-width: 1440px)"
+            srcset="./assets/images/image-read-together-desktop.webp"
+          />
+
+          <source
+            media="(min-width: 786px)"
+            srcset="./assets/images/image-read-together-tablet.webp"
+          />
+
+          <img
+            class="faq-image"
+            src="./assets/images/image-read-together-mobile.webp"
+            alt="A group of people sitting down and reading together"
+          />
+        </picture>
+      </section>
+      <section class="community">
+        <div class="community__text-container">
+          <h2 class="community__text-title text-preset-2-mobile">
+            Not your average book <span class="circle-accent">club</span>
+          </h2>
+          <p class="community__text-desctiption text-preset-5">
+            Connect with a community that speaks your language - from
+            <span class="text-bold">Python</span> to
+            <span class="text-bold">TypeScript</span> and everything in between.
+            Our discussions blend technical depth with practical applications.
+          </p>
+        </div>
+        <picture class="community__image-container">
+          <source
+            media="(min-width: 1440px)"
+            srcset="./assets/images/image-not-average-desktop.webp"
+          />
+
+          <source
+            media="(min-width: 768px)"
+            srcset="./assets/images/image-not-average-tablet.webp"
+          />
+          <img
+            class="community-image"
+            src="./assets/images/image-not-average-mobile.webp"
+            alt="A group of people sitting discussing a book"
+          />
+        </picture>
+      </section>
+      <section class="journey">
+        <div class="journey__card">
+          <h2 class="journey__title text-preset-2-mobile">
+            Your tech reading journey
+          </h2>
+          <div class="journey__steps-container text-preset-6-mobile">
+            <div class="journey__step">
+              <p class="step__number">1</p>
+              <p class="step__text">Choose your membership tier</p>
+            </div>
+            <div class="journey__step journey-arrow">
+              <img src="./assets/images/pattern-arrow.svg" alt="" />
+            </div>
+            <div class="journey__step">
+              <p class="step__number">2</p>
+              <p class="step__text">Get your monthly book selection</p>
+            </div>
+            <div class="journey__step journey-arrow">
+              <img src="./assets/images/pattern-arrow.svg" alt="" />
+            </div>
+            <div class="journey__step">
+              <p class="step__number">3</p>
+              <p class="step__text">Join our discussion forums</p>
+            </div>
+            <div class="journey__step journey-arrow">
+              <img src="./assets/images/pattern-arrow.svg" alt="" />
+            </div>
+            <div class="journey__step">
+              <p class="step__number">4</p>
+              <p class="step__text">Attend exclusion meetups</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="membership">
+        <h2 class="membership__title text-preset-2-mobile">
+          Membership options
+        </h2>
+        <div class="membership__cards-container">
+          <div class="membership__card">
+            <div class="membership__type">
+              <p class="type-text text-preset-4">Starter</p>
+              <div class="price-container">
+                <p class="dollar-amount text-preset-3-mobile">$19</p>
+                <p class="price-text text-preset-5">/month</p>
+              </div>
+            </div>
+            <div class="membership__features">
+              <div class="feature">
+                <img
+                  src="./assets/images/icon-check.svg"
+                  alt="checkmark icon"
+                />
+                <p class="feature__text text-preset-5">1 book/month</p>
+              </div>
+              <div class="feature">
+                <img
+                  src="./assets/images/icon-check.svg"
+                  alt="checkmark icon"
+                />
+                <p class="feature__text text-preset-5">Online forums</p>
+              </div>
+            </div>
+            <button class="primary-button">Subscribe now</button>
+          </div>
+
+          <div class="membership__card membership__card--pro">
+            <div class="membership__type">
+              <p class="type-text text-preset-4">Pro</p>
+              <div class="price-container">
+                <p class="dollar-amount text-preset-3-mobile">$29</p>
+                <p class="price-text text-preset-5">/month</p>
+              </div>
+            </div>
+            <div class="membership__features">
+              <div class="feature">
+                <img
+                  src="./assets/images/icon-check.svg"
+                  alt="checkmark icon"
+                />
+                <p class="feature__text text-preset-5">2 books/month</p>
+              </div>
+              <div class="feature">
+                <img
+                  src="./assets/images/icon-check.svg"
+                  alt="checkmark icon"
+                />
+                <p class="feature__text text-preset-5">Virtual meetups</p>
+              </div>
+            </div>
+            <button class="primary-button">Subscribe now</button>
+          </div>
+
+          <div class="membership__card">
+            <div class="membership__type">
+              <p class="type-text text-preset-4">Enterprise</p>
+              <div class="price-container">
+                <p class="membership__price text-preset-3-mobile">Custom</p>
+              </div>
+            </div>
+            <div class="membership__features">
+              <div class="feature">
+                <img
+                  src="./assets/images/icon-check.svg"
+                  alt="checkmark icon"
+                />
+                <p class="feature__text text-preset-5">Team access</p>
+              </div>
+              <div class="feature">
+                <img
+                  src="./assets/images/icon-check.svg"
+                  alt="checkmark icon"
+                />
+                <p class="feature__text text-preset-5">Private sessions</p>
+              </div>
+            </div>
+            <button class="primary-button">Talk to us</button>
+          </div>
+        </div>
+      </section>
+      <section class="review">
+        <div class="stars">
+          <img src="./assets/images/icon-star.svg" alt="star icon" />
+          <img src="./assets/images/icon-star.svg" alt="star icon" />
+          <img src="./assets/images/icon-star.svg" alt="star icon" />
+          <img src="./assets/images/icon-star.svg" alt="star icon" />
+          <img src="./assets/images/icon-star.svg" alt="star icon" />
+        </div>
+        <p class="review__text text-preset-3-mobile">
+          "This book club transformed my technical reading from a solitary
+          activity into an enriching community experience. The discussions are
+          gold!"
+        </p>
+        <p class="review__author text-preset-5">
+          Sarah Chen, Software Architect
+        </p>
+      </section>
+    </div>
+    <footer class="footer">
+      <div class="footer__cta">
+        <h2 class="footer__title text-preset-2-mobile">
+          Ready to debug your reading list?
+        </h2>
+        <button class="secondary-button">
+          Review membership options
+          <img src="./assets/images/icon-arrow-up.svg" alt="up arrow icon" />
+        </button>
+        <div class="review__summary-container">
+          <img
+            class="review-avatars"
+            src="./assets/images/image-avatars.webp"
+            alt="Three small images of faces"
+          />
+          <div class="star__container">
+            <div class="stars">
+              <img src="./assets/images/icon-star.svg" alt="star icon" />
+              <img src="./assets/images/icon-star.svg" alt="star icon" />
+              <img src="./assets/images/icon-star.svg" alt="star icon" />
+              <img src="./assets/images/icon-star.svg" alt="star icon" />
+              <img src="./assets/images/icon-star.svg" alt="star icon" />
+            </div>
+            <p class="text-preset-7">200+ developers joined already</p>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p class="footer__copyright text-preset-7">© 2025 - Tech Book club</p>
+        <div class="social__logos">
+          <img src="./assets/images/logo-bluesky.svg" alt="Bluesky logo" />
+          <img src="./assets/images/logo-linkedin.svg" alt="Linkedin logo" />
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
